@@ -60,7 +60,6 @@ def chat(chat_request: ChatRequest):
         "content": question
     })
 
-    print(json.dumps(messages, indent=2))
 
     # Call Groq
     try:
