@@ -15,7 +15,7 @@ app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:5173",
-        "https://rkraj-portfolio.vercel.app/"
+        "https://rkraj-portfolio.vercel.app"
     ],
     allow_credentials=True,
     allow_methods=["*"],
