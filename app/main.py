@@ -1,5 +1,5 @@
 import json
-from fastapi import FastAPI
+from fastapi import FastAPI, Path
 from fastapi.responses import StreamingResponse
 from fastapi import HTTPException
 
@@ -8,10 +8,10 @@ from app.prompts import SYSTEM_PROMPT
 from app.schema import ChatRequest, ChatMessage
 app = FastAPI(title="AI Candidate Assistant")
 
-
+CANDIDATE_FILE = Path(__file__).resolve().parent / "candidate.json"
 
 def load_candidate():
-    with open("app/candidate.json", "r") as file:
+    with open(CANDIDATE_FILE, "r") as file:
         return json.load(file)
 
 
