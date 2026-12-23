@@ -1,0 +1,24 @@
+# POST http://127.0.0.1:8000/chat
+# Content-Type: application/json
+
+# {
+#     "question": "Tell me about Ravi's projects",
+#     "history": []
+# }
+
+POST http://127.0.0.1:8000/chat
+Content-Type: application/json
+
+{
+    "question": "Which one was the hardest?",
+    "history": [
+        {
+            "role": "user",
+            "content": "Tell me about Ravi's projects"
+        },
+        {
+            "role": "assistant",
+            "content": "Ravi worked on Bepensa, Reward Service, Mars Sampling and Products Catalogue Service."
+        }
+    ]
+}

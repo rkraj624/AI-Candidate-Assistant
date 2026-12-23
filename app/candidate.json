@@ -1,0 +1,191 @@
+{
+  "personal_info": {
+    "name": "Ravi Raja",
+    "phone": "+91 6302028752",
+    "email": "iamravikishanraj@gmail.com",
+    "professional_title": "Senior Backend Engineer",
+    "professional_summary": "Senior Backend Engineer with 3+ years building high-throughput Java systems at scale, including 65% latency reduction, 60% fewer failures, and 40K+ requests/day. Specialised in microservices, distributed systems, and performance engineering. Experienced in end-to-end architecture ownership, technical decision-making, and mentoring. Seeking SSE roles where scalability and reliability are core."
+  },
+  "education": [
+    {
+      "institution": "DR BC ROY Engineering College",
+      "degree": "B.Tech",
+      "field": "Computer Science Engineering",
+      "start_date": "2018-06",
+      "end_date": "2022-07",
+      "cgpa": 8.8,
+      "cgpa_scale": 10,
+      "location": "Durgapur, West Bengal"
+    }
+  ],
+  "skills": {
+    "languages": [
+      "Java",
+      "JavaScript"
+    ],
+    "frameworks_and_libraries": [
+      "Spring",
+      "Spring Boot",
+      "REST APIs",
+      "JPA",
+      "JWT",
+      "OAuth",
+      "Hibernate",
+      "Spring Security"
+    ],
+    "cloud_and_devops": [
+      "AWS (IAM, VPC)",
+      "Kubernetes",
+      "Docker",
+      "Jenkins"
+    ],
+    "messaging_and_caching": [
+      "Kafka",
+      "Kafka Streams",
+      "Redis"
+    ],
+    "databases": [
+      "MySQL",
+      "PostgreSQL",
+      "DynamoDB",
+      "Amazon Redshift"
+    ],
+    "architecture": [
+      "Microservices",
+      "RESTful APIs",
+      "Event-Driven Architecture",
+      "Async Processing"
+    ],
+    "computer_science": [
+      "Data Structures and Algorithms",
+      "OOPs",
+      "Java Collections",
+      "Low-Level Design",
+      "High-Level Design"
+    ]
+  },
+  "experience": [
+    {
+      "company": "Salescode.AI",
+      "title": "Senior Software Engineer",
+      "start_date": "2023-01",
+      "end_date": "2026-07",
+      "technologies": [
+        "Java",
+        "Spring Boot",
+        "Kafka",
+        "MySQL",
+        "Redis"
+      ],
+      "responsibilities_and_impact": [
+        "Led end-to-end backend engineering across 3+ production services for enterprise clients, including Bepensa/Coca-Cola Mexico and Mars Sampling, owning architecture, core development, and production deployments.",
+        "Defined API contracts and service boundaries for new microservices, collaborating with product and frontend teams to align technical design with business requirements.",
+        "Maintained 100% production stability across payment, order, and rewards domains under concurrent high-traffic conditions."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Bepensa — Credit Management & Orders (Coca-Cola Mexico)",
+      "type": "Professional project",
+      "highlights": [
+        "Architected Credit Management using the Saga pattern for distributed transaction handling, reducing operational failures by 60% and enabling graceful recovery from partial-failure scenarios.",
+        "Designed asynchronous non-blocking RESTful APIs over synchronous calls, cutting average response time by 20% and preventing cascading failures in dependent services."
+      ],
+      "technologies": [
+        "Java",
+        "Spring Boot",
+        "Microservices",
+        "Saga Pattern",
+        "REST APIs"
+      ]
+    },
+    {
+      "name": "Reward Service",
+      "type": "Professional project",
+      "highlights": [
+        "Designed a modular microservices-based reward system from scratch, handling 40,000+ requests/day with high availability and fault isolation.",
+        "Architected a Redis caching strategy using TTL and eviction policies, reducing processing latency by 65% and sustaining throughput under peak traffic.",
+        "Built real-time anomaly detection and Slack alerting for the reward pipeline, reducing incident response time by 40%."
+      ],
+      "technologies": [
+        "Java",
+        "Spring Boot",
+        "Microservices",
+        "Redis",
+        "Slack Alerting"
+      ]
+    },
+    {
+      "name": "Mars Sampling — Payments & Redemptions",
+      "type": "Professional project",
+      "highlights": [
+        "Integrated Paytm and Qwikcilver behind a unified abstraction layer, enabling future provider additions without changes to core service logic.",
+        "Resolved payment race conditions across a multi-node environment via distributed locking with Redis, guaranteeing idempotent transaction execution for 10,000+ active users."
+      ],
+      "technologies": [
+        "Java",
+        "Spring Boot",
+        "Redis",
+        "Distributed Locking",
+        "Payment Integrations"
+      ]
+    },
+    {
+      "name": "Products Catalogue Service",
+      "type": "Personal project",
+      "highlights": [
+        "Architected primary-replica database routing using Spring JDBC and lazy connection proxies, implementing a read-after-write consistency mechanism to prevent stale reads caused by replication lag.",
+        "Developed a custom API rate-limiting engine supporting Token Bucket, Leaky Bucket, Sliding Window, and Fixed Window algorithms, with HTTP 429 responses, rate-limit headers, and user/IP-based throttling.",
+        "Implemented role-based access control with stateless Spring Security, optimistic locking to prevent lost updates, and Spring AOP for enforcing primary-database routing on critical authentication and write operations."
+      ],
+      "technologies": [
+        "Spring Boot",
+        "Spring Security",
+        "JPA",
+        "MySQL",
+        "Maven",
+        "Spring JDBC",
+        "Spring AOP"
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Lead Performer Award",
+      "organization": "Salescode.AI",
+      "date": "2023-07",
+      "description": "Recognised for consistently delivering high-impact backend features and driving project execution excellence."
+    },
+    {
+      "title": "Best International Project of the Year",
+      "description": "Awarded for outstanding engineering quality and on-time delivery of the Bepensa (Coca-Cola Mexico) enterprise project."
+    },
+    {
+      "title": "LeetCode / GeeksforGeeks",
+      "description": "750+",
+      "type": "Problem-solving"
+    }
+  ],
+  "certifications": [],
+  "social_links": {
+    "linkedin": {
+      "profile_label": "ravi-raj",
+      "url": null
+    },
+    "portfolio": {
+      "profile_label": "rkraj-portfolio",
+      "url": null
+    },
+    "coding_profiles": [
+      {
+        "platforms": [
+          "LeetCode",
+          "GeeksforGeeks"
+        ],
+        "achievement": "750+",
+        "url": null
+      }
+    ]
+  }
+}
