@@ -7,7 +7,20 @@ from fastapi import HTTPException
 from app.config import client, MODEL
 from app.prompts import SYSTEM_PROMPT
 from app.schema import ChatRequest, ChatMessage
+from fastapi.middleware.cors import CORSMiddleware
+
 app = FastAPI(title="AI Candidate Assistant")
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://localhost:5173",
+        "https://rkraj-portfolio.vercel.app/"
+    ],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 CANDIDATE_FILE = Path(__file__).resolve().parent / "candidate.json"
 

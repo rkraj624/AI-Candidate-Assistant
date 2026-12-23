@@ -6,7 +6,7 @@
 #     "history": []
 # }
 
-POST http://127.0.0.1:8000/chat
+POST https://ai-candidate-assistant.onrender.com/chat
 Content-Type: application/json
 
 {
