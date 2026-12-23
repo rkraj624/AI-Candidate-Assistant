@@ -1,5 +1,6 @@
 import json
-from fastapi import FastAPI, Path
+from fastapi import FastAPI
+from pathlib import Path
 from fastapi.responses import StreamingResponse
 from fastapi import HTTPException
 
